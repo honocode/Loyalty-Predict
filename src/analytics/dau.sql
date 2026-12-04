@@ -1,5 +1,6 @@
 SELECT substr (DtCriacao,0, 11) AS DtDia,
-       IDCliente
+       count (DISTINCT IdCliente) AS DAU
 
 FROM transacoes
-LIMIT 10
+GROUP BY 1
+ORDER BY DtDia
