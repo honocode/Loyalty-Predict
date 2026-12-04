@@ -1,1 +1,1 @@
-# -Loyalty-Predict-
+Building the first metrics.
